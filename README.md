@@ -24,6 +24,8 @@ The following compilation command was used: 
   
 ## How to cite
 
+If you use these numerical codes in your research, please cite:
+
 > *Barrier crossing in a two-state system: Effect of bias and stochastic fields*
 > 
 > Sara Oliver-Bonafoux, Raúl Toral, and Amitabha Chakrabarti
